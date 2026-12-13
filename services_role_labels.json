@@ -1,0 +1,1409 @@
+[
+  {
+    "row_id": 15856,
+    "message_index": 0,
+    "start": 83,
+    "end": 85,
+    "role": "other"
+  },
+  {
+    "row_id": 2990,
+    "message_index": 19,
+    "start": 68,
+    "end": 71,
+    "role": "quoted"
+  },
+  {
+    "row_id": 17213,
+    "message_index": 0,
+    "start": 400,
+    "end": 404,
+    "role": "buyer"
+  },
+  {
+    "row_id": 11546,
+    "message_index": 0,
+    "start": 214,
+    "end": 220,
+    "role": "buyer"
+  },
+  {
+    "row_id": 8827,
+    "message_index": 0,
+    "start": 55,
+    "end": 59,
+    "role": "other"
+  },
+  {
+    "row_id": 10353,
+    "message_index": 33,
+    "start": 22,
+    "end": 26,
+    "role": "quoted"
+  },
+  {
+    "row_id": 7762,
+    "message_index": 0,
+    "start": 130,
+    "end": 132,
+    "role": "other"
+  },
+  {
+    "row_id": 8218,
+    "message_index": 12,
+    "start": 3,
+    "end": 6,
+    "role": "quoted"
+  },
+  {
+    "row_id": 5135,
+    "message_index": 0,
+    "start": 352,
+    "end": 357,
+    "role": "buyer"
+  },
+  {
+    "row_id": 11050,
+    "message_index": 7,
+    "start": 107,
+    "end": 111,
+    "role": "other"
+  },
+  {
+    "row_id": 13729,
+    "message_index": 4,
+    "start": 63,
+    "end": 68,
+    "role": "quoted"
+  },
+  {
+    "row_id": 14176,
+    "message_index": 12,
+    "start": 24,
+    "end": 27,
+    "role": "other"
+  },
+  {
+    "row_id": 810,
+    "message_index": 0,
+    "start": 100,
+    "end": 103,
+    "role": "other"
+  },
+  {
+    "row_id": 1638,
+    "message_index": 0,
+    "start": 97,
+    "end": 100,
+    "role": "other"
+  },
+  {
+    "row_id": 203,
+    "message_index": 0,
+    "start": 133,
+    "end": 134,
+    "role": "other"
+  },
+  {
+    "row_id": 16336,
+    "message_index": 0,
+    "start": 31,
+    "end": 33,
+    "role": "other"
+  },
+  {
+    "row_id": 15579,
+    "message_index": 0,
+    "start": 83,
+    "end": 85,
+    "role": "other"
+  },
+  {
+    "row_id": 3010,
+    "message_index": 0,
+    "start": 559,
+    "end": 568,
+    "role": "buyer"
+  },
+  {
+    "row_id": 2737,
+    "message_index": 4,
+    "start": 0,
+    "end": 4,
+    "role": "buyer"
+  },
+  {
+    "row_id": 15709,
+    "message_index": 4,
+    "start": 0,
+    "end": 3,
+    "role": "buyer"
+  },
+  {
+    "row_id": 14477,
+    "message_index": 7,
+    "start": 11,
+    "end": 13,
+    "role": "other"
+  },
+  {
+    "row_id": 10402,
+    "message_index": 2,
+    "start": 23,
+    "end": 25,
+    "role": "other"
+  },
+  {
+    "row_id": 6782,
+    "message_index": 0,
+    "start": 327,
+    "end": 329,
+    "role": "other"
+  },
+  {
+    "row_id": 9050,
+    "message_index": 5,
+    "start": 57,
+    "end": 63,
+    "role": "quoted"
+  },
+  {
+    "row_id": 17412,
+    "message_index": 30,
+    "start": 33,
+    "end": 35,
+    "role": "other"
+  },
+  {
+    "row_id": 15302,
+    "message_index": 15,
+    "start": 0,
+    "end": 4,
+    "role": "buyer"
+  },
+  {
+    "row_id": 17840,
+    "message_index": 5,
+    "start": 11,
+    "end": 14,
+    "role": "other"
+  },
+  {
+    "row_id": 18295,
+    "message_index": 13,
+    "start": 102,
+    "end": 106,
+    "role": "quoted"
+  },
+  {
+    "row_id": 13899,
+    "message_index": 0,
+    "start": 64,
+    "end": 65,
+    "role": "other"
+  },
+  {
+    "row_id": 3137,
+    "message_index": 24,
+    "start": 156,
+    "end": 161,
+    "role": "buyer"
+  },
+  {
+    "row_id": 19553,
+    "message_index": 23,
+    "start": 154,
+    "end": 161,
+    "role": "buyer"
+  },
+  {
+    "row_id": 7373,
+    "message_index": 0,
+    "start": 193,
+    "end": 195,
+    "role": "other"
+  },
+  {
+    "row_id": 13499,
+    "message_index": 0,
+    "start": 83,
+    "end": 85,
+    "role": "other"
+  },
+  {
+    "row_id": 15334,
+    "message_index": 4,
+    "start": 51,
+    "end": 52,
+    "role": "other"
+  },
+  {
+    "row_id": 3241,
+    "message_index": 10,
+    "start": 37,
+    "end": 40,
+    "role": "other"
+  },
+  {
+    "row_id": 16062,
+    "message_index": 32,
+    "start": 3,
+    "end": 6,
+    "role": "other"
+  },
+  {
+    "row_id": 6551,
+    "message_index": 3,
+    "start": 18,
+    "end": 22,
+    "role": "other"
+  },
+  {
+    "row_id": 9736,
+    "message_index": 6,
+    "start": 0,
+    "end": 7,
+    "role": "other"
+  },
+  {
+    "row_id": 18063,
+    "message_index": 10,
+    "start": 14,
+    "end": 18,
+    "role": "buyer"
+  },
+  {
+    "row_id": 9448,
+    "message_index": 2,
+    "start": 56,
+    "end": 58,
+    "role": "other"
+  },
+  {
+    "row_id": 113,
+    "message_index": 10,
+    "start": 26,
+    "end": 29,
+    "role": "other"
+  },
+  {
+    "row_id": 13232,
+    "message_index": 22,
+    "start": 0,
+    "end": 4,
+    "role": "buyer"
+  },
+  {
+    "row_id": 1919,
+    "message_index": 0,
+    "start": 74,
+    "end": 77,
+    "role": "other"
+  },
+  {
+    "row_id": 5928,
+    "message_index": 21,
+    "start": 0,
+    "end": 3,
+    "role": "other"
+  },
+  {
+    "row_id": 13877,
+    "message_index": 11,
+    "start": 14,
+    "end": 16,
+    "role": "other"
+  },
+  {
+    "row_id": 16094,
+    "message_index": 13,
+    "start": 0,
+    "end": 7,
+    "role": "other"
+  },
+  {
+    "row_id": 2650,
+    "message_index": 0,
+    "start": 73,
+    "end": 78,
+    "role": "buyer"
+  },
+  {
+    "row_id": 3437,
+    "message_index": 0,
+    "start": 30,
+    "end": 34,
+    "role": "other"
+  },
+  {
+    "row_id": 5586,
+    "message_index": 60,
+    "start": 99,
+    "end": 101,
+    "role": "other"
+  },
+  {
+    "row_id": 19048,
+    "message_index": 20,
+    "start": 10,
+    "end": 12,
+    "role": "other"
+  },
+  {
+    "row_id": 15953,
+    "message_index": 0,
+    "start": 46,
+    "end": 49,
+    "role": "other"
+  },
+  {
+    "row_id": 15434,
+    "message_index": 6,
+    "start": 33,
+    "end": 38,
+    "role": "other"
+  },
+  {
+    "row_id": 14578,
+    "message_index": 0,
+    "start": 93,
+    "end": 99,
+    "role": "quoted"
+  },
+  {
+    "row_id": 4764,
+    "message_index": 10,
+    "start": 0,
+    "end": 4,
+    "role": "quoted"
+  },
+  {
+    "row_id": 16435,
+    "message_index": 0,
+    "start": 101,
+    "end": 105,
+    "role": "other"
+  },
+  {
+    "row_id": 17084,
+    "message_index": 9,
+    "start": 0,
+    "end": 5,
+    "role": "other"
+  },
+  {
+    "row_id": 7462,
+    "message_index": 5,
+    "start": 11,
+    "end": 14,
+    "role": "quoted"
+  },
+  {
+    "row_id": 4553,
+    "message_index": 9,
+    "start": 3,
+    "end": 6,
+    "role": "other"
+  },
+  {
+    "row_id": 4633,
+    "message_index": 2,
+    "start": 57,
+    "end": 60,
+    "role": "other"
+  },
+  {
+    "row_id": 12869,
+    "message_index": 1,
+    "start": 34,
+    "end": 38,
+    "role": "other"
+  },
+  {
+    "row_id": 7398,
+    "message_index": 1,
+    "start": 83,
+    "end": 85,
+    "role": "other"
+  },
+  {
+    "row_id": 11223,
+    "message_index": 9,
+    "start": 100,
+    "end": 103,
+    "role": "other"
+  },
+  {
+    "row_id": 2718,
+    "message_index": 8,
+    "start": 12,
+    "end": 17,
+    "role": "buyer"
+  },
+  {
+    "row_id": 14339,
+    "message_index": 0,
+    "start": 42,
+    "end": 44,
+    "role": "other"
+  },
+  {
+    "row_id": 10207,
+    "message_index": 0,
+    "start": 52,
+    "end": 56,
+    "role": "other"
+  },
+  {
+    "row_id": 15041,
+    "message_index": 11,
+    "start": 17,
+    "end": 22,
+    "role": "quoted"
+  },
+  {
+    "row_id": 11683,
+    "message_index": 13,
+    "start": 19,
+    "end": 21,
+    "role": "quoted"
+  },
+  {
+    "row_id": 9847,
+    "message_index": 18,
+    "start": 37,
+    "end": 42,
+    "role": "buyer"
+  },
+  {
+    "row_id": 1834,
+    "message_index": 1,
+    "start": 25,
+    "end": 29,
+    "role": "quoted"
+  },
+  {
+    "row_id": 16569,
+    "message_index": 7,
+    "start": 11,
+    "end": 14,
+    "role": "other"
+  },
+  {
+    "row_id": 18126,
+    "message_index": 0,
+    "start": 294,
+    "end": 302,
+    "role": "buyer"
+  },
+  {
+    "row_id": 3444,
+    "message_index": 0,
+    "start": 52,
+    "end": 54,
+    "role": "buyer"
+  },
+  {
+    "row_id": 16410,
+    "message_index": 2,
+    "start": 85,
+    "end": 88,
+    "role": "buyer"
+  },
+  {
+    "row_id": 18222,
+    "message_index": 0,
+    "start": 223,
+    "end": 226,
+    "role": "other"
+  },
+  {
+    "row_id": 13077,
+    "message_index": 31,
+    "start": 0,
+    "end": 7,
+    "role": "other"
+  },
+  {
+    "row_id": 6630,
+    "message_index": 0,
+    "start": 67,
+    "end": 77,
+    "role": "buyer"
+  },
+  {
+    "row_id": 10707,
+    "message_index": 45,
+    "start": 43,
+    "end": 46,
+    "role": "other"
+  },
+  {
+    "row_id": 5787,
+    "message_index": 0,
+    "start": 69,
+    "end": 73,
+    "role": "quoted"
+  },
+  {
+    "row_id": 2866,
+    "message_index": 0,
+    "start": 83,
+    "end": 85,
+    "role": "other"
+  },
+  {
+    "row_id": 619,
+    "message_index": 0,
+    "start": 405,
+    "end": 409,
+    "role": "other"
+  },
+  {
+    "row_id": 12116,
+    "message_index": 4,
+    "start": 9,
+    "end": 16,
+    "role": "other"
+  },
+  {
+    "row_id": 19551,
+    "message_index": 4,
+    "start": 13,
+    "end": 14,
+    "role": "quoted"
+  },
+  {
+    "row_id": 3099,
+    "message_index": 11,
+    "start": 0,
+    "end": 10,
+    "role": "buyer"
+  },
+  {
+    "row_id": 5535,
+    "message_index": 0,
+    "start": 557,
+    "end": 560,
+    "role": "other"
+  },
+  {
+    "row_id": 17100,
+    "message_index": 0,
+    "start": 83,
+    "end": 85,
+    "role": "other"
+  },
+  {
+    "row_id": 11061,
+    "message_index": 0,
+    "start": 44,
+    "end": 46,
+    "role": "other"
+  },
+  {
+    "row_id": 1250,
+    "message_index": 0,
+    "start": 169,
+    "end": 172,
+    "role": "buyer"
+  },
+  {
+    "row_id": 12487,
+    "message_index": 0,
+    "start": 29,
+    "end": 31,
+    "role": "other"
+  },
+  {
+    "row_id": 1423,
+    "message_index": 0,
+    "start": 94,
+    "end": 97,
+    "role": "other"
+  },
+  {
+    "row_id": 8837,
+    "message_index": 0,
+    "start": 214,
+    "end": 216,
+    "role": "other"
+  },
+  {
+    "row_id": 8580,
+    "message_index": 8,
+    "start": 22,
+    "end": 28,
+    "role": "quoted"
+  },
+  {
+    "row_id": 16601,
+    "message_index": 0,
+    "start": 239,
+    "end": 242,
+    "role": "other"
+  },
+  {
+    "row_id": 15883,
+    "message_index": 0,
+    "start": 54,
+    "end": 58,
+    "role": "other"
+  },
+  {
+    "row_id": 11821,
+    "message_index": 0,
+    "start": 77,
+    "end": 80,
+    "role": "other"
+  },
+  {
+    "row_id": 13713,
+    "message_index": 12,
+    "start": 26,
+    "end": 30,
+    "role": "quoted"
+  },
+  {
+    "row_id": 3843,
+    "message_index": 20,
+    "start": 21,
+    "end": 23,
+    "role": "quoted"
+  },
+  {
+    "row_id": 6687,
+    "message_index": 6,
+    "start": 16,
+    "end": 20,
+    "role": "other"
+  },
+  {
+    "row_id": 12897,
+    "message_index": 7,
+    "start": 16,
+    "end": 18,
+    "role": "other"
+  },
+  {
+    "row_id": 19391,
+    "message_index": 16,
+    "start": 23,
+    "end": 25,
+    "role": "buyer"
+  },
+  {
+    "row_id": 9526,
+    "message_index": 11,
+    "start": 107,
+    "end": 116,
+    "role": "buyer"
+  },
+  {
+    "row_id": 6199,
+    "message_index": 4,
+    "start": 5,
+    "end": 7,
+    "role": "other"
+  },
+  {
+    "row_id": 13695,
+    "message_index": 0,
+    "start": 159,
+    "end": 161,
+    "role": "other"
+  },
+  {
+    "row_id": 628,
+    "message_index": 10,
+    "start": 9,
+    "end": 13,
+    "role": "other"
+  },
+  {
+    "row_id": 7911,
+    "message_index": 0,
+    "start": 474,
+    "end": 477,
+    "role": "other"
+  },
+  {
+    "row_id": 8997,
+    "message_index": 16,
+    "start": 36,
+    "end": 39,
+    "role": "other"
+  },
+  {
+    "row_id": 520,
+    "message_index": 10,
+    "start": 3,
+    "end": 14,
+    "role": "quoted"
+  },
+  {
+    "row_id": 438,
+    "message_index": 0,
+    "start": 447,
+    "end": 451,
+    "role": "buyer"
+  },
+  {
+    "row_id": 18046,
+    "message_index": 18,
+    "start": 12,
+    "end": 16,
+    "role": "buyer"
+  },
+  {
+    "row_id": 6802,
+    "message_index": 17,
+    "start": 16,
+    "end": 18,
+    "role": "other"
+  },
+  {
+    "row_id": 9979,
+    "message_index": 0,
+    "start": 185,
+    "end": 187,
+    "role": "other"
+  },
+  {
+    "row_id": 2421,
+    "message_index": 8,
+    "start": 65,
+    "end": 69,
+    "role": "buyer"
+  },
+  {
+    "row_id": 5374,
+    "message_index": 3,
+    "start": 30,
+    "end": 51,
+    "role": "other"
+  },
+  {
+    "row_id": 10459,
+    "message_index": 16,
+    "start": 0,
+    "end": 2,
+    "role": "other"
+  },
+  {
+    "row_id": 19492,
+    "message_index": 9,
+    "start": 12,
+    "end": 16,
+    "role": "quoted"
+  },
+  {
+    "row_id": 6740,
+    "message_index": 0,
+    "start": 44,
+    "end": 49,
+    "role": "buyer"
+  },
+  {
+    "row_id": 7420,
+    "message_index": 1,
+    "start": 25,
+    "end": 34,
+    "role": "buyer"
+  },
+  {
+    "row_id": 2096,
+    "message_index": 14,
+    "start": 19,
+    "end": 22,
+    "role": "other"
+  },
+  {
+    "row_id": 7961,
+    "message_index": 2,
+    "start": 339,
+    "end": 342,
+    "role": "other"
+  },
+  {
+    "row_id": 19137,
+    "message_index": 12,
+    "start": 0,
+    "end": 3,
+    "role": "other"
+  },
+  {
+    "row_id": 1576,
+    "message_index": 2,
+    "start": 58,
+    "end": 62,
+    "role": "buyer"
+  },
+  {
+    "row_id": 18658,
+    "message_index": 0,
+    "start": 492,
+    "end": 496,
+    "role": "buyer"
+  },
+  {
+    "row_id": 16247,
+    "message_index": 12,
+    "start": 52,
+    "end": 54,
+    "role": "other"
+  },
+  {
+    "row_id": 19226,
+    "message_index": 5,
+    "start": 38,
+    "end": 41,
+    "role": "other"
+  },
+  {
+    "row_id": 17666,
+    "message_index": 83,
+    "start": 20,
+    "end": 22,
+    "role": "other"
+  },
+  {
+    "row_id": 14362,
+    "message_index": 1,
+    "start": 14,
+    "end": 17,
+    "role": "buyer"
+  },
+  {
+    "row_id": 13955,
+    "message_index": 1,
+    "start": 54,
+    "end": 57,
+    "role": "other"
+  },
+  {
+    "row_id": 10241,
+    "message_index": 0,
+    "start": 199,
+    "end": 203,
+    "role": "other"
+  },
+  {
+    "row_id": 19506,
+    "message_index": 19,
+    "start": 0,
+    "end": 4,
+    "role": "other"
+  },
+  {
+    "row_id": 8673,
+    "message_index": 0,
+    "start": 422,
+    "end": 426,
+    "role": "buyer"
+  },
+  {
+    "row_id": 9361,
+    "message_index": 6,
+    "start": 64,
+    "end": 68,
+    "role": "buyer"
+  },
+  {
+    "row_id": 9198,
+    "message_index": 0,
+    "start": 33,
+    "end": 35,
+    "role": "other"
+  },
+  {
+    "row_id": 4966,
+    "message_index": 1,
+    "start": 15,
+    "end": 17,
+    "role": "other"
+  },
+  {
+    "row_id": 7216,
+    "message_index": 0,
+    "start": 38,
+    "end": 41,
+    "role": "other"
+  },
+  {
+    "row_id": 12795,
+    "message_index": 8,
+    "start": 43,
+    "end": 49,
+    "role": "quoted"
+  },
+  {
+    "row_id": 9041,
+    "message_index": 4,
+    "start": 4,
+    "end": 7,
+    "role": "other"
+  },
+  {
+    "row_id": 3022,
+    "message_index": 11,
+    "start": 3,
+    "end": 8,
+    "role": "buyer"
+  },
+  {
+    "row_id": 2782,
+    "message_index": 0,
+    "start": 83,
+    "end": 85,
+    "role": "other"
+  },
+  {
+    "row_id": 16164,
+    "message_index": 2,
+    "start": 15,
+    "end": 17,
+    "role": "other"
+  },
+  {
+    "row_id": 9595,
+    "message_index": 9,
+    "start": 151,
+    "end": 152,
+    "role": "quoted"
+  },
+  {
+    "row_id": 3199,
+    "message_index": 1,
+    "start": 97,
+    "end": 98,
+    "role": "other"
+  },
+  {
+    "row_id": 15745,
+    "message_index": 0,
+    "start": 465,
+    "end": 469,
+    "role": "buyer"
+  },
+  {
+    "row_id": 3774,
+    "message_index": 0,
+    "start": 45,
+    "end": 48,
+    "role": "other"
+  },
+  {
+    "row_id": 16536,
+    "message_index": 11,
+    "start": 13,
+    "end": 16,
+    "role": "buyer"
+  },
+  {
+    "row_id": 9168,
+    "message_index": 0,
+    "start": 19,
+    "end": 22,
+    "role": "quoted"
+  },
+  {
+    "row_id": 850,
+    "message_index": 1,
+    "start": 0,
+    "end": 6,
+    "role": "quoted"
+  },
+  {
+    "row_id": 15725,
+    "message_index": 0,
+    "start": 197,
+    "end": 199,
+    "role": "other"
+  },
+  {
+    "row_id": 8938,
+    "message_index": 0,
+    "start": 413,
+    "end": 415,
+    "role": "other"
+  },
+  {
+    "row_id": 7436,
+    "message_index": 0,
+    "start": 59,
+    "end": 64,
+    "role": "other"
+  },
+  {
+    "row_id": 1457,
+    "message_index": 1,
+    "start": 21,
+    "end": 25,
+    "role": "other"
+  },
+  {
+    "row_id": 16921,
+    "message_index": 2,
+    "start": 38,
+    "end": 42,
+    "role": "other"
+  },
+  {
+    "row_id": 14170,
+    "message_index": 4,
+    "start": 3,
+    "end": 6,
+    "role": "buyer"
+  },
+  {
+    "row_id": 14515,
+    "message_index": 0,
+    "start": 33,
+    "end": 37,
+    "role": "other"
+  },
+  {
+    "row_id": 6977,
+    "message_index": 5,
+    "start": 22,
+    "end": 29,
+    "role": "buyer"
+  },
+  {
+    "row_id": 2803,
+    "message_index": 0,
+    "start": 43,
+    "end": 46,
+    "role": "other"
+  },
+  {
+    "row_id": 18,
+    "message_index": 0,
+    "start": 53,
+    "end": 60,
+    "role": "buyer"
+  },
+  {
+    "row_id": 6183,
+    "message_index": 0,
+    "start": 66,
+    "end": 70,
+    "role": "other"
+  },
+  {
+    "row_id": 9409,
+    "message_index": 10,
+    "start": 21,
+    "end": 22,
+    "role": "quoted"
+  },
+  {
+    "row_id": 9197,
+    "message_index": 0,
+    "start": 107,
+    "end": 110,
+    "role": "other"
+  },
+  {
+    "row_id": 9534,
+    "message_index": 8,
+    "start": 15,
+    "end": 16,
+    "role": "buyer"
+  },
+  {
+    "row_id": 5954,
+    "message_index": 26,
+    "start": 15,
+    "end": 17,
+    "role": "other"
+  },
+  {
+    "row_id": 12486,
+    "message_index": 11,
+    "start": 46,
+    "end": 48,
+    "role": "other"
+  },
+  {
+    "row_id": 19210,
+    "message_index": 7,
+    "start": 3,
+    "end": 10,
+    "role": "buyer"
+  },
+  {
+    "row_id": 7027,
+    "message_index": 0,
+    "start": 48,
+    "end": 51,
+    "role": "quoted"
+  },
+  {
+    "row_id": 3897,
+    "message_index": 10,
+    "start": 0,
+    "end": 4,
+    "role": "buyer"
+  },
+  {
+    "row_id": 3802,
+    "message_index": 0,
+    "start": 298,
+    "end": 302,
+    "role": "other"
+  },
+  {
+    "row_id": 8382,
+    "message_index": 11,
+    "start": 89,
+    "end": 94,
+    "role": "buyer"
+  },
+  {
+    "row_id": 7606,
+    "message_index": 60,
+    "start": 53,
+    "end": 59,
+    "role": "quoted"
+  },
+  {
+    "row_id": 17355,
+    "message_index": 0,
+    "start": 106,
+    "end": 108,
+    "role": "quoted"
+  },
+  {
+    "row_id": 19277,
+    "message_index": 20,
+    "start": 201,
+    "end": 204,
+    "role": "other"
+  },
+  {
+    "row_id": 772,
+    "message_index": 1,
+    "start": 137,
+    "end": 139,
+    "role": "other"
+  },
+  {
+    "row_id": 1557,
+    "message_index": 0,
+    "start": 387,
+    "end": 391,
+    "role": "buyer"
+  },
+  {
+    "row_id": 15132,
+    "message_index": 0,
+    "start": 32,
+    "end": 34,
+    "role": "other"
+  },
+  {
+    "row_id": 14242,
+    "message_index": 0,
+    "start": 43,
+    "end": 52,
+    "role": "other"
+  },
+  {
+    "row_id": 178,
+    "message_index": 6,
+    "start": 24,
+    "end": 27,
+    "role": "quoted"
+  },
+  {
+    "row_id": 2081,
+    "message_index": 7,
+    "start": 62,
+    "end": 64,
+    "role": "other"
+  },
+  {
+    "row_id": 13510,
+    "message_index": 0,
+    "start": 83,
+    "end": 85,
+    "role": "other"
+  },
+  {
+    "row_id": 13495,
+    "message_index": 0,
+    "start": 210,
+    "end": 213,
+    "role": "other"
+  },
+  {
+    "row_id": 16151,
+    "message_index": 32,
+    "start": 60,
+    "end": 63,
+    "role": "other"
+  },
+  {
+    "row_id": 8963,
+    "message_index": 0,
+    "start": 31,
+    "end": 33,
+    "role": "other"
+  },
+  {
+    "row_id": 18912,
+    "message_index": 0,
+    "start": 53,
+    "end": 55,
+    "role": "other"
+  },
+  {
+    "row_id": 10093,
+    "message_index": 0,
+    "start": 193,
+    "end": 197,
+    "role": "other"
+  },
+  {
+    "row_id": 778,
+    "message_index": 18,
+    "start": 8,
+    "end": 14,
+    "role": "buyer"
+  },
+  {
+    "row_id": 2531,
+    "message_index": 8,
+    "start": 29,
+    "end": 31,
+    "role": "other"
+  },
+  {
+    "row_id": 3164,
+    "message_index": 8,
+    "start": 82,
+    "end": 86,
+    "role": "buyer"
+  },
+  {
+    "row_id": 10418,
+    "message_index": 1,
+    "start": 11,
+    "end": 16,
+    "role": "buyer"
+  },
+  {
+    "row_id": 14815,
+    "message_index": 4,
+    "start": 26,
+    "end": 28,
+    "role": "quoted"
+  },
+  {
+    "row_id": 10645,
+    "message_index": 3,
+    "start": 0,
+    "end": 5,
+    "role": "buyer"
+  },
+  {
+    "row_id": 10599,
+    "message_index": 0,
+    "start": 85,
+    "end": 89,
+    "role": "quoted"
+  },
+  {
+    "row_id": 2123,
+    "message_index": 0,
+    "start": 70,
+    "end": 74,
+    "role": "other"
+  },
+  {
+    "row_id": 8975,
+    "message_index": 4,
+    "start": 7,
+    "end": 14,
+    "role": "buyer"
+  },
+  {
+    "row_id": 2332,
+    "message_index": 0,
+    "start": 79,
+    "end": 81,
+    "role": "buyer"
+  },
+  {
+    "row_id": 13371,
+    "message_index": 0,
+    "start": 35,
+    "end": 38,
+    "role": "other"
+  },
+  {
+    "row_id": 7590,
+    "message_index": 0,
+    "start": 62,
+    "end": 65,
+    "role": "other"
+  },
+  {
+    "row_id": 9070,
+    "message_index": 1,
+    "start": 61,
+    "end": 64,
+    "role": "other"
+  },
+  {
+    "row_id": 15186,
+    "message_index": 9,
+    "start": 15,
+    "end": 21,
+    "role": "quoted"
+  },
+  {
+    "row_id": 2670,
+    "message_index": 18,
+    "start": 20,
+    "end": 23,
+    "role": "buyer"
+  },
+  {
+    "row_id": 16195,
+    "message_index": 4,
+    "start": 30,
+    "end": 33,
+    "role": "quoted"
+  },
+  {
+    "row_id": 6671,
+    "message_index": 2,
+    "start": 15,
+    "end": 18,
+    "role": "other"
+  },
+  {
+    "row_id": 2151,
+    "message_index": 0,
+    "start": 46,
+    "end": 50,
+    "role": "other"
+  },
+  {
+    "row_id": 16738,
+    "message_index": 6,
+    "start": 3,
+    "end": 6,
+    "role": "buyer"
+  },
+  {
+    "row_id": 1119,
+    "message_index": 0,
+    "start": 83,
+    "end": 85,
+    "role": "other"
+  }
+]
